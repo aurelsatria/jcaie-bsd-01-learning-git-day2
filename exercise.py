@@ -13,7 +13,7 @@ diskon *= subtotal
 ppn = subtotal_after_disc * 0.11
 total = subtotal_after_disc + ppn
 
-# display output
+# output
 print(f"""
 === STRUK PEMBELIAN ===
 Menu      : {menu} x{jumlah_porsi}
